@@ -1,5 +1,9 @@
 # 万家灯火
 
+**[下载 Windows 64 位单文件版（约 124 MB）](https://github.com/TomSmithHou/WanjiaDenghuo/releases/download/v1.2.1/WanjiaDenghuo-1.2.1-Windows-x64.exe)**　｜　[版本说明与 SHA-256 校验值](https://github.com/TomSmithHou/WanjiaDenghuo/releases/tag/v1.2.1)
+
+下载后双击 `WanjiaDenghuo-1.2.1-Windows-x64.exe` 就能玩，无需安装 Godot。
+
 在江畔的五个街坊建楼、挂铃，给十条灯龙各画一条巡游路线。灯龙每到一站，就奏响那里的音。让它们错开半拍，听听同一座城能奏出几种轮唱。
 
 ![十条灯龙穿过五坊，桥上与江面同时亮起花火](docs/fireworks.png)
@@ -8,13 +12,15 @@
 
 ## 开始一场灯会
 
-1. 下载并解压仓库，或用 Git 克隆。用 [Godot 标准版](https://godotengine.org/download/archive/) 导入根目录的 `project.godot`。建议使用 4.7.2，首次导入需要等待字体和音频处理完毕。
-2. 按 **F5** 启动游戏，进入新城后依次按 **1 → 2 → 3**。经过灯坊、渡口和戏台，办完第一场灯会，金鳞便会沿这三站巡游。
-3. 按 **B** 营造楼亭，按 **R** 编排路线。右键点站点可以调音，空格试听，回车保存。心愿满时回到城里按空格放花火，按 **Tab** 赏景。
+1. 进入新城后依次按 **1 → 2 → 3**。经过灯坊、渡口和戏台，办完第一场灯会，金鳞便会沿这三站巡游。
+2. 按 **B** 营造楼亭，按 **R** 编排路线。右键点站点可以调音，空格试听，回车保存。
+3. 心愿满时回到城里按**空格**放花火，按 **Tab** 赏景。
 
 游戏使用本地存档。Windows 下的工程版和独立版共用 `%APPDATA%\WanjiaDenghuo\LanternTown`。如果已有进度，建议先备份这个目录，避免同时打开两个版本。
 
 ## 开发与测试
+
+下载并解压仓库，或用 Git 克隆。用 [Godot 标准版](https://godotengine.org/download/archive/) 导入根目录的 `project.godot`。建议使用 4.7.2，首次导入需要等待字体和音频处理完毕。按 **F5** 启动游戏。
 
 主场景是 [game.tscn](game.tscn)。[town.gd](scripts/town.gd) 负责经营与巡游，[score.gd](scripts/score.gd) 计算乐谱得分，[music.gd](scripts/music.gd) 播放乐音，[city.gd](scripts/city.gd) 绘制街景。音效与字体已经随仓库提供。
 
